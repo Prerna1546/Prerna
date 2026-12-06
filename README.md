@@ -9,7 +9,7 @@ Username: Prerna1546
 
 💜 MCA Student | Aspiring Data Analyst | Tech Enthusiast
 
-Curious mind • Analytical thinker • Lifelong learner
+Curious mind • Analytical thinker • Lifelong learner 
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Exploring+the+world+of+Data+Analytics;Learning+Python+%26+SQL;Turning+curiosity+into+knowledge;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing SVG" />
 
