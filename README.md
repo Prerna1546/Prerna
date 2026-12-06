@@ -83,20 +83,6 @@ My areas of interest include:
 💡 Data-Driven Decision Making
 🌱 My Learning Journey
 
-I'm continuously working on strengthening my technical foundation and expanding my knowledge.
-
-python
-learning_journey = {
-    "Python": "Building programming fundamentals",
-    "SQL": "Learning database queries",
-    "DSA": "Improving problem-solving skills",
-    "Data Analytics": "Exploring analytical concepts",
-    "Git & GitHub": "Version control and collaboration"
-}
-
-for skill, goal in learning_journey.items():
-    print(f"Currently learning {skill}: {goal}")
-
 🚀 Projects & Contributions
 
 I believe the best way to learn technology is by applying it.
